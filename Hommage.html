@@ -244,6 +244,67 @@
             padding-top: 15px;
             border-top: 1px solid #ddd;
         }
+
+        .full-text {
+            background: white;
+            padding: 20px;
+            border-radius: 6px;
+            margin-top: 20px;
+            border-left: 4px solid #8b7355;
+            line-height: 2.2;
+            color: #333;
+            font-size: 0.95em;
+        }
+
+        .full-text p {
+            margin-bottom: 15px;
+        }
+
+        .full-text p:last-child {
+            margin-bottom: 0;
+        }
+
+        .toggle-btn {
+            background: #8b7355;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 0.95em;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .toggle-btn:hover {
+            background: #5a4a42;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .toggle-btn:active {
+            transform: translateY(0);
+        }
+
+        #translation-display h3 {
+            font-size: 1.2em;
+            margin: 0 0 15px 0;
+            color: #5a4a42;
+        }
+
+        #translation-display h4 {
+            font-size: 1em;
+            margin: 15px 0 10px 0;
+            color: #5a4a42;
+            font-weight: 600;
+        }
+
+        #translation-display p {
+            font-size: 1em;
+            line-height: 1.8;
+            color: #333;
+            margin: 0 0 15px 0;
+        }
     </style>
 </head>
 <body>
@@ -260,22 +321,12 @@
         <div class="content">
             <div class="section">
                 <h2>Texte Tibétain</h2>
-                <div style="background: white; padding: 20px; border-radius: 6px; margin-bottom: 15px; border-left: 4px solid #999; line-height: 2.4; color: #666;">
-                    ༄༅། །ན་མོ་ལོ་ཀེ་ཤྭ་ར་ཡ།   འཇིག་རྟེན་དབང་ཕྱུག་ལ་ཕྱག་འཚལ་ལོ།   དོན་ནི།   མཁྱེན་པའི་ཡེ་ཤེས་གང་གིས་ཤེས་བྱའི་ཆོས་ཀུན་འགྲོ་འོང་རྟག་ཆད་ཡོད་མེད་གཅིག་ཐ་དད་སོགས་སྤྲོས་པའི་མཐའ་བརྒྱད་གང་དུའང་གྲུབ་པ་མེད་པའི་གནས་ལུགས་དེ་ཁོ་ན་ཉིད་ཇི་ལྟ་བར་གཟིགས་ཀྱང་།   བརྩེ་བ་སྙིང་རྗེ་ཆེན་པོའི་དབང་གིས་འགྲོ་བའི་དོན་ལ་མཐའ་གཅིག་ཏུ་བརྩོན་པར་མཛད་པའི་བླ་མ་མཆོག་རང་ལ་ཐེག་ཆེན་གྱི་ལམ་སྟོན་པ་པོ་དང་།   སངས་རྒྱས་ཐམས་ཅད་ཀྱི་སྙིང་རྗེའི་རང་གཟུགས་འཕགས་པ་སྤྱན་རས་གཟིགས་ཞེས་འགྲོ་བ་མགོན་མེད་རྣམས་ཀྱི་མགོན་དུ་གྱུར་པ་དབྱེར་མི་ཕྱེད་པ་དེ་ལ།   དུས་རྟག་ཏུ་སྒོ་གསུམ་གུས་པས་བཏུད་དེ་ཕྱག་འཚལ་ལོ། །ཞེས་པའོ།
-                </div>
                 <div class="instruction">
                     💡 Cliquez sur les mots tibétains pour voir leur traduction
                 </div>
                 <div class="text-box" id="tibetanText">
                 </div>
-                <button class="reset-btn" onclick="toggleTranslation()">Traduire</button>
                 <div class="stats" id="stats"></div>
-                <div id="translation-display" style="display: none; background: #f5f5f5; padding: 20px; border-radius: 6px; margin-top: 20px; border-left: 4px solid #8b7355; line-height: 1.8; color: #333; font-size: 0.98em;">
-                    <h3 style="font-size: 1.1em; margin: 0 0 15px 0;">Hommage au lama et à Avalokiteśvara</h3>
-                    <p style="margin: 0 0 15px 0;">Namo Lokeśvarāya. Je rends hommage au Seigneur du monde.</p>
-                    <h4 style="font-size: 1em; margin: 15px 0 10px 0;">Le sens :</h4>
-                    <p>Celui qui, avec la sagesse primordiale de sa connaissance, voit tel qu'il est le mode d'être, l'ainsité de tous les phénomènes connaissables — lesquels ne sont établis dans aucun des huit extrêmes de l'élaboration, tels qu'aller et venir, éternalisme et nihilisme, existence et inexistence, unité et multiplicité —, et pourtant, mû par son amour et sa grande compassion, s'emploie exclusivement au bien des êtres sensibles, c'est le lama suprême, qui m'enseigne la voie du Grand Véhicule, et c'est le noble Avalokiteśvara, ainsi nommé, incarnation même de la compassion de tous les bouddhas, devenu le protecteur des êtres sensibles qui n'en ont aucun. À ce lama indissociable d'Avalokiteśvara, en tout temps, je rends hommage, m'inclinant avec respect par mes trois portes. Tel est le sens.</p>
-                </div>
             </div>
             
             <div class="section">
@@ -290,6 +341,28 @@
                     <tbody id="vocabBody">
                     </tbody>
                 </table>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section" style="grid-column: 1 / -1;">
+                <h2>Texte Tibétain Complet</h2>
+                <div class="full-text" style="margin-top: 0;">
+                    <p>༄༅། །ན་མོ་ལོ་ཀེ་ཤྭ་ར་ཡ།   འཇིག་རྟེན་དབང་ཕྱུག་ལ་ཕྱག་འཚལ་ལོ།   དོན་ནི།   མཁྱེན་པའི་ཡེ་ཤེས་གང་གིས་ཤེས་བྱའི་ཆོས་ཀུན་འགྲོ་འོང་རྟག་ཆད་ཡོད་མེད་གཅིག་ཐ་དད་སོགས་སྤྲོས་པའི་མཐའ་བརྒྱད་གང་དུའང་གྲུབ་པ་མེད་པའི་གནས་ལུགས་དེ་ཁོ་ན་ཉིད་ཇི་ལྟ་བར་གཟིགས་ཀྱང་།   བརྩེ་བ་སྙིང་རྗེ་ཆེན་པོའི་དབང་གིས་འགྲོ་བའི་དོན་ལ་མཐའ་གཅིག་ཏུ་བརྩོན་པར་མཛད་པའི་བླ་མ་མཆོག་རང་ལ་ཐེག་ཆེན་གྱི་ལམ་སྟོན་པ་པོ་དང་།   སངས་རྒྱས་ཐམས་ཅད་ཀྱི་སྙིང་རྗེའི་རང་གཟུགས་འཕགས་པ་སྤྱན་རས་གཟིགས་ཞེས་འགྲོ་བ་མགོན་མེད་རྣམས་ཀྱི་མགོན་དུ་གྱུར་པ་དབྱེར་མི་ཕྱེད་པ་དེ་ལ།   དུས་རྟག་ཏུ་སྒོ་གསུམ་གུས་པས་བཏུད་དེ་ཕྱག་འཚལ་ལོ། །ཞེས་པའོ།</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="section" style="grid-column: 1 / -1;">
+                <h2>Traduction Française</h2>
+                <button class="toggle-btn" onclick="toggleTranslation(event)" style="width: 100%; margin-top: 0;">📖 Afficher la traduction</button>
+                <div id="translation-display" class="text-box" style="display: none; margin-top: 10px;">
+                    <h3>Hommage au lama et à Avalokiteśvara</h3>
+                    <p>Namo Lokeśvarāya. Je rends hommage au Seigneur du monde.</p>
+                    <h4>Le sens :</h4>
+                    <p>Celui qui, avec la sagesse primordiale de sa connaissance, voit tel qu'il est le mode d'être, l'ainsité de tous les phénomènes connaissables — lesquels ne sont établis dans aucun des huit extrêmes de l'élaboration, tels qu'aller et venir, éternalisme et nihilisme, existence et inexistence, unité et multiplicité —, et pourtant, mû par son amour et sa grande compassion, s'emploie exclusivement au bien des êtres sensibles, c'est le lama suprême, qui m'enseigne la voie du Grand Véhicule, et c'est le noble Avalokiteśvara, ainsi nommé, incarnation même de la compassion de tous les bouddhas, devenu le protecteur des êtres sensibles qui n'en ont aucun. À ce lama indissociable d'Avalokiteśvara, en tout temps, je rends hommage, m'inclinant avec respect par mes trois portes. Tel est le sens.</p>
+                </div>
             </div>
         </div>
     </div>
@@ -475,11 +548,19 @@
             }
         }
 
-        function toggleTranslation() {
+        function toggleTranslation(event) {
             const translationDisplay = document.getElementById('translation-display');
-            translationDisplay.style.display = translationDisplay.style.display === 'none' ? 'block' : 'none';
-            
-            // Réinitialiser la surbrillance quand on affiche la traduction
+            const button = event.target;
+
+            if (translationDisplay.style.display === 'none') {
+                translationDisplay.style.display = 'block';
+                button.textContent = '📖 Masquer la traduction';
+            } else {
+                translationDisplay.style.display = 'none';
+                button.textContent = '📖 Afficher la traduction';
+            }
+
+            // Réinitialiser la surbrillance
             document.querySelectorAll('.tibetan-word').forEach(w => w.classList.remove('active'));
             document.querySelectorAll('table tr').forEach(r => r.classList.remove('highlighted'));
             document.getElementById('stats').textContent = '';
