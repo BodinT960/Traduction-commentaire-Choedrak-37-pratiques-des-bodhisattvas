@@ -25,7 +25,9 @@ html body {
 }
 
 /* ---------- Barre du site ---------- */
-html body .ttb-bar {
+html body header.ttb-bar {
+  display: block;
+  color: var(--encre);
   background: var(--papier);
   border-bottom: 1px solid var(--filet);
   margin: 0;
@@ -81,6 +83,35 @@ html body .ttb-bar {
   text-decoration: none;
 }
 .ttb-nav a:hover { color: var(--grenat); }
+
+/* ---------- Pied de page ---------- */
+html body footer.ttb-footer {
+  padding: 0;
+  border: 0;
+  text-align: left;
+  font-family: var(--font-body);
+  background: var(--indigo);
+  color: var(--indigo-clair);
+  margin-top: 0;
+}
+.ttb-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 15px;
+}
+.ttb-footer .ttb-logo { color: var(--papier); }
+.ttb-footer a { color: var(--or); text-decoration: none; }
+.ttb-footer a:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .ttb-nav { display: none; }
+}
 
 /* ---------- Conteneur ---------- */
 html body .container {
@@ -323,29 +354,7 @@ html body .nav-card::after {
   font-weight: 600;
 }
 
-/* ---------- Pied de page ---------- */
-.ttb-footer {
-  background: var(--indigo);
-  color: var(--indigo-clair);
-  margin-top: 0;
-}
-.ttb-footer-inner {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 40px 24px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
-  font-size: 15px;
-}
-.ttb-footer .ttb-logo { color: var(--papier); }
-.ttb-footer a { color: var(--or); text-decoration: none; }
-.ttb-footer a:hover { text-decoration: underline; }
-
 @media (max-width: 700px) {
-  .ttb-nav { display: none; }
   html body .header, html body .header-top { padding-left: 20px; padding-right: 20px; }
   html body .header h1 { font-size: 1.7em; }
   html body .content { padding: 20px 16px 0; }
