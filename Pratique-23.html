@@ -10,7 +10,7 @@
         body {
             font-family: 'Georgia', serif;
             line-height: 1.6;
-            background: linear-gradient(135deg, #f5f5dc 0%, #fffaf0 100%);
+            background: #fbf9f5;
             padding: 20px; min-height: 100vh;
         }
         .container {
@@ -20,7 +20,7 @@
         .header-top {
             display: flex; align-items: center; justify-content: space-between;
             padding: 20px 30px 0 30px;
-            background: linear-gradient(135deg, #8b7355 0%, #5a4a42 100%);
+            background: #1a2341;
         }
         .back-button {
             display: inline-block; background: rgba(255,255,255,0.2); color: white;
@@ -29,47 +29,64 @@
         }
         .back-button:hover { background: rgba(255,255,255,0.3); transform: translateX(-3px); }
         .header {
-            background: linear-gradient(135deg, #8b7355 0%, #5a4a42 100%);
+            background: #1a2341;
             color: white; padding: 30px; text-align: center;
         }
         .header h1 { font-size: 1.6em; font-weight: normal; letter-spacing: 1px; margin-bottom: 5px; }
         .header p { font-size: 0.95em; font-style: italic; opacity: 0.9; }
         .content { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 30px; }
         @media (max-width: 1000px) { .content { grid-template-columns: 1fr; } }
-        .section { padding: 20px; border-radius: 8px; background: #faf8f3; }
+        .section { padding: 20px; border-radius: 8px; background: #f1ebdf; }
         .section h2 {
-            color: #5a4a42; margin-bottom: 15px; font-size: 1.2em; font-weight: bold;
-            border-bottom: 2px solid #8b7355; padding-bottom: 10px;
+            color: #221e1a; margin-bottom: 15px; font-size: 1.2em; font-weight: bold;
+            border-bottom: 2px solid #7b2232; padding-bottom: 10px;
         }
         .text-box {
             background: white; padding: 20px; border-radius: 6px; margin-bottom: 15px;
-            border-left: 4px solid #8b7355; line-height: 2.2; word-break: break-word;
+            border-left: 4px solid #7b2232; line-height: 2.2; word-break: break-word;
         }
         .tibetan-word {
             cursor: pointer; padding: 2px 6px; border-radius: 4px;
             transition: all 0.2s ease; display: inline-block; font-weight: 500;
-            color: #5a4a42; background: #f0ebe5; margin: 2px; border: 1px solid #d4c4b0;
+            color: #221e1a; background: #f1ebdf; margin: 2px; border: 1px solid #e2d8c5;
         }
-        .tibetan-word:hover { background: #8b7355; color: white; transform: scale(1.05); }
-        .tibetan-word.active { background: #8b7355; color: white; box-shadow: 0 0 10px rgba(139,115,85,0.5); }
+        .tibetan-word:hover { background: #7b2232; color: white; transform: scale(1.05); }
+        .tibetan-word.active { background: #7b2232; color: white; box-shadow: 0 0 10px rgba(123, 34, 50,0.5); }
         .vocabulary-table { width: 100%; border-collapse: collapse; background: white; font-size: 0.9em; }
-        .vocabulary-table thead { background: #8b7355; color: white; position: sticky; top: 0; }
-        .vocabulary-table th, .vocabulary-table td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+        .vocabulary-table thead { background: #7b2232; color: white; position: sticky; top: 0; }
+        .vocabulary-table th, .vocabulary-table td { padding: 12px; text-align: left; border-bottom: 1px solid #e2d8c5; }
         .vocabulary-table tbody { display: block; max-height: 450px; overflow-y: auto; }
         .vocabulary-table thead, .vocabulary-table tr { display: table; width: 100%; table-layout: fixed; }
-        .vocabulary-table tr.highlighted { background-color: #fff3cd !important; border-left: 4px solid #8b7355; }
-        .tibetan-term { color: #5a4a42; font-weight: 600; }
-        .stats { background: #f0ebe5; padding: 12px; border-radius: 6px; margin-top: 15px; color: #5a4a42; font-weight: 500; }
+        .vocabulary-table tr.highlighted { background-color: #f6ecd0 !important; border-left: 4px solid #7b2232; }
+        .tibetan-term { color: #221e1a; font-weight: 600; }
+        .stats { background: #f1ebdf; padding: 12px; border-radius: 6px; margin-top: 15px; color: #221e1a; font-weight: 500; }
         .toggle-btn {
-            background: #8b7355; color: white; border: none; padding: 15px;
+            background: #7b2232; color: white; border: none; padding: 15px;
             border-radius: 5px; cursor: pointer; font-size: 1em; width: 100%; font-weight: bold;
         }
-        #french-text h3 { font-size: 1.1em; margin: 0 0 15px 0; color: #5a4a42; }
-        #french-text h4 { font-size: 1em; margin: 15px 0 10px 0; color: #5a4a42; font-weight: 600; }
-        .toggle-btn:hover { background: #5a4a42; }
+        #french-text h3 { font-size: 1.1em; margin: 0 0 15px 0; color: #221e1a; }
+        #french-text h4 { font-size: 1em; margin: 15px 0 10px 0; color: #221e1a; font-weight: 600; }
+        .toggle-btn:hover { background: #221e1a; }
     </style>
+    <!-- ttb-theme -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Tibetan:wght@400;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/tibwithtom.css">
+    <style>:root { --ttb-ornement: "རྒྱལ་སྲས་ལག་ལེན་སོ་བདུན་མ།"; }</style>
+    <!-- /ttb-theme -->
 </head>
 <body>
+    <!-- ttb-bar -->
+    <header class="ttb-bar"><div class="ttb-bar-inner">
+        <a class="ttb-logo" href="https://tibwithtom.com/"><span class="ttb-logo-mark">ཐ</span><span class="ttb-logo-name">Tom tibétain</span></a>
+        <nav class="ttb-nav">
+            <a href="index.html">Les 37 pratiques</a>
+            <a href="https://tibwithtom.com/projets">Bibliothèque</a>
+            <a href="https://tibwithtom.com/">Le site ↗</a>
+        </nav>
+    </div></header>
+    <!-- /ttb-bar -->
     <div class="container">
         <div class="header-top">
             <a href="index.html" class="back-button">← Retour à l'accueil</a>
@@ -82,7 +99,7 @@
         <div class="content">
             <div class="section">
                 <h2>Texte Tibétain Interactif</h2>
-                <div style="background: #faf8f3; padding: 10px; border-radius: 6px; margin-bottom: 15px; color: #5a4a42; font-size: 0.85em; border-left: 4px solid #8b7355;">
+                <div style="background: #f1ebdf; padding: 10px; border-radius: 6px; margin-bottom: 15px; color: #221e1a; font-size: 0.85em; border-left: 4px solid #7b2232;">
                     💡 Cliquez sur les segments pour voir la traduction
                 </div>
                 <div class="text-box" id="tibetanText"></div>
@@ -259,5 +276,11 @@
             btn.textContent = (text.style.display === 'none') ? '📖 Afficher la traduction' : '📖 Masquer la traduction';
         }
     </script>
+    <!-- ttb-footer -->
+    <footer class="ttb-footer"><div class="ttb-footer-inner">
+        <a class="ttb-logo" href="https://tibwithtom.com/"><span class="ttb-logo-mark">ཐ</span><span class="ttb-logo-name">Tom tibétain</span></a>
+        <span>Apprendre le tibétain en français, de l'alphabet aux textes. · <a href="https://tibwithtom.com/">tibwithtom.com</a></span>
+    </div></footer>
+    <!-- /ttb-footer -->
 </body>
 </html>

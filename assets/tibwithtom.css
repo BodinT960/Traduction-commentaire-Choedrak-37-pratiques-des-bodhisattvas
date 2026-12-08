@@ -1,0 +1,356 @@
+/* Thème « Tom tibétain » : reprend la charte de tibwithtom.com */
+:root {
+  --encre: #221e1a;
+  --encre-douce: #5d554b;
+  --filet: #e2d8c5;
+  --grenat: #7b2232;
+  --grenat-fonce: #651b29;
+  --indigo: #1a2341;
+  --indigo-clair: #c9cedd;
+  --lin: #f1ebdf;
+  --or: #d4aa45;
+  --turquoise: #1d6f68;
+  --papier: #fbf9f5;
+  --font-body: "Source Sans 3", "Noto Serif Tibetan", system-ui, sans-serif;
+  --font-heading: "EB Garamond", "Noto Serif Tibetan", Georgia, serif;
+  --font-tib: "Noto Serif Tibetan", serif;
+}
+
+html body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  color: var(--encre);
+  background: var(--papier);
+  padding: 0;
+}
+
+/* ---------- Barre du site ---------- */
+html body .ttb-bar {
+  background: var(--papier);
+  border-bottom: 1px solid var(--filet);
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+.ttb-bar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.ttb-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--encre);
+}
+.ttb-logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 4px;
+  background: var(--grenat);
+  color: var(--papier);
+  font-family: var(--font-tib);
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ttb-logo-name {
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 500;
+}
+.ttb-nav {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+.ttb-nav a {
+  color: var(--encre-douce);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ttb-nav a:hover { color: var(--grenat); }
+
+/* ---------- Conteneur ---------- */
+html body .container {
+  background: var(--papier);
+  border-radius: 0;
+  box-shadow: none;
+  margin: 0 auto 0;
+  max-width: 1200px;
+  padding: 0;
+}
+
+/* ---------- En-tête des pages de pratique ---------- */
+html body .header-top {
+  background: var(--indigo);
+  padding: 22px 40px 0;
+}
+html body .header {
+  background: var(--indigo);
+  text-align: left;
+  padding: 26px 40px 44px;
+}
+html body .header::before {
+  content: var(--ttb-ornement, "");
+  display: block;
+  font-family: var(--font-tib);
+  color: var(--or);
+  font-size: 30px;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+html body .header h1 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 2.4em;
+  line-height: 1.15;
+  letter-spacing: 0;
+  color: var(--papier);
+  margin-bottom: 12px;
+}
+html body .header p {
+  color: var(--indigo-clair);
+  font-style: italic;
+  opacity: 1;
+}
+html body .back-button {
+  background: transparent;
+  border: 1px solid rgba(212, 170, 69, 0.5);
+  color: var(--or);
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 16px;
+}
+html body .back-button:hover {
+  background: var(--or);
+  color: var(--indigo);
+  border-color: var(--or);
+}
+
+/* ---------- Sections ---------- */
+html body .content { padding: 32px 40px 0; gap: 28px; }
+html body .content:last-of-type { padding-bottom: 48px; }
+html body .section {
+  background: #fff;
+  border: 1px solid var(--filet);
+  border-top: 3px solid var(--grenat);
+  border-radius: 4px;
+  padding: 24px;
+}
+html body .section h2,
+html body .section-title {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 1.6em;
+  color: var(--encre);
+  border-bottom: 1px solid var(--filet);
+  padding-bottom: 10px;
+}
+html body .text-box,
+html body .text-box-full,
+html body .full-text {
+  background: var(--papier);
+  border-left: 3px solid var(--or);
+  border-radius: 4px;
+  color: var(--encre);
+}
+html body .full-text,
+html body .text-box-full,
+html body #tibetanText {
+  font-family: var(--font-tib);
+  font-size: 1.15em;
+}
+html body .instruction {
+  background: var(--lin);
+  border-left: 3px solid var(--turquoise);
+  color: var(--encre-douce);
+  border-radius: 4px;
+}
+html body .stats { color: var(--encre-douce); border-top-color: var(--filet); }
+
+/* Mots tibétains cliquables */
+html body .tibetan-word {
+  font-family: var(--font-tib);
+  font-size: 1.05em;
+  color: var(--encre);
+  background: var(--lin);
+  border: 1px solid var(--filet);
+  border-radius: 4px;
+}
+html body .tibetan-word:hover,
+html body .tibetan-word.active {
+  background: var(--grenat);
+  border-color: var(--grenat);
+  color: var(--papier);
+  box-shadow: 0 0 0 3px rgba(212, 170, 69, 0.35);
+}
+
+/* Tableau de vocabulaire */
+html body .vocabulary-table thead { background: var(--indigo); color: var(--papier); }
+html body .vocabulary-table th { font-weight: 600; font-size: 14px; letter-spacing: .02em; }
+html body .vocabulary-table td { border-bottom: 1px solid var(--filet); }
+html body .vocabulary-table tbody tr:hover { background: var(--lin); }
+html body .vocabulary-table tbody tr.highlighted {
+  background: #f6ecd0 !important;
+  border-left: 3px solid var(--or);
+}
+html body .tibetan-term { font-family: var(--font-tib); color: var(--grenat); font-weight: 400; font-size: 1.05em; }
+html body .translation { color: var(--encre); }
+
+/* Boutons */
+html body .toggle-btn,
+html body .reset-btn {
+  background: var(--grenat);
+  color: var(--papier);
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+html body .toggle-btn:hover,
+html body .reset-btn:hover {
+  background: var(--grenat-fonce);
+  box-shadow: none;
+}
+
+/* Traduction */
+html body #translation-display h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5em;
+  font-weight: 500;
+  color: var(--grenat) !important;
+}
+html body #translation-display h4 {
+  font-family: var(--font-heading);
+  font-size: 1.2em;
+  color: var(--encre) !important;
+}
+html body #translation-display p { color: var(--encre) !important; font-family: var(--font-body); }
+
+/* ---------- Page d'accueil ---------- */
+html body > .container > header {
+  background: var(--indigo);
+  border-bottom: 0;
+  text-align: left;
+  margin: 0;
+  padding: 56px 48px 52px;
+}
+html body > .container > header::before {
+  content: var(--ttb-ornement, "");
+  display: block;
+  font-family: var(--font-tib);
+  color: var(--or);
+  font-size: 56px;
+  line-height: 1.5;
+  margin-bottom: 18px;
+}
+html body > .container > header h1 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 2.9em;
+  line-height: 1.12;
+  letter-spacing: 0;
+  color: var(--papier);
+}
+html body > .container > header .author { color: var(--indigo-clair); }
+
+html body .intro {
+  background: transparent;
+  border-left: 3px solid var(--or);
+  color: var(--encre-douce);
+  margin: 40px 48px;
+  border-radius: 0;
+}
+html body .nav-section { margin: 0 48px; padding-bottom: 48px; }
+html body .nav-section h2 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: 2.2em;
+  color: var(--encre);
+  text-align: left;
+}
+html body .nav-links { gap: 0 40px; }
+html body .nav-card {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--filet);
+  border-radius: 0;
+  text-align: left;
+  align-items: flex-start;
+  justify-content: flex-start;
+  min-height: 0;
+  padding: 24px 0 28px;
+}
+html body .nav-card:hover {
+  background: transparent;
+  border-color: var(--filet);
+  transform: none;
+  box-shadow: none;
+}
+html body .nav-card .ttb-num {
+  font-family: var(--font-tib);
+  color: var(--grenat);
+  font-size: 28px;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+html body .nav-card h3 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.45em;
+  color: var(--encre);
+  margin-bottom: 6px;
+}
+html body .nav-card p { color: var(--encre-douce); font-size: 15px; }
+html body .nav-card:hover h3 { color: var(--grenat); }
+html body .nav-card::after {
+  content: "Lire →";
+  margin-top: 12px;
+  color: var(--turquoise);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ---------- Pied de page ---------- */
+.ttb-footer {
+  background: var(--indigo);
+  color: var(--indigo-clair);
+  margin-top: 0;
+}
+.ttb-footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 15px;
+}
+.ttb-footer .ttb-logo { color: var(--papier); }
+.ttb-footer a { color: var(--or); text-decoration: none; }
+.ttb-footer a:hover { text-decoration: underline; }
+
+@media (max-width: 700px) {
+  .ttb-nav { display: none; }
+  html body .header, html body .header-top { padding-left: 20px; padding-right: 20px; }
+  html body .header h1 { font-size: 1.7em; }
+  html body .content { padding: 20px 16px 0; }
+  html body > .container > header { padding: 40px 22px; }
+  html body > .container > header::before { font-size: 36px; }
+  html body > .container > header h1 { font-size: 2em; }
+  html body .intro, html body .nav-section { margin-left: 22px; margin-right: 22px; }
+}
