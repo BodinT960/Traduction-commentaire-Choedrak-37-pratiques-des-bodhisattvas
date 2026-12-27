@@ -113,6 +113,29 @@ html body footer.ttb-footer {
   .ttb-nav { display: none; }
 }
 
+/* ---------- Ligne vers le livre, au-dessus du pied de page ---------- */
+html body .ttb-livre {
+  background: var(--lin);
+  border-top: 1px solid var(--filet);
+}
+html body .ttb-livre p {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 22px 24px;
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--encre);
+  text-align: left;
+}
+html body .ttb-livre a {
+  color: var(--grenat);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+html body .ttb-livre a:hover { color: var(--grenat-fonce); }
+
 /* ---------- Conteneur ---------- */
 html body .container {
   background: var(--papier);
